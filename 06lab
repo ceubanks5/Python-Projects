@@ -1,0 +1,25 @@
+#Charles Eubanks
+option = 'y'
+calories = 4.33
+while (option == 'y' or option == 'Y'):
+   minutes=input('Number of Minutes:')
+   if minutes.isspace():
+        print("Minutes Cannat be Blank")
+        option=input('Again y/n:')
+        continue
+   min=int(minutes)
+   if min < 5:
+        print('Miuntes Must be Greater than 5')
+        option=input('Again y/n:')
+        continue
+   else:
+        m = min + 1
+        for x in range (5,m,5):
+            print('minutes:', x ,'Calories:', calories*x )
+        option=input('Again y/n:')
+        
+
+
+
+    
+   

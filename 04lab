@@ -1,0 +1,44 @@
+#Charles Eubanks
+name=input('Enter Name:')
+lenstr=len(name)
+pa=input('Enter Payment Amount:')
+actnumb=input('Account Number:')
+if name.isspace():
+    print('Name Cannot be blank')
+elif not name.isalpha():
+    print("Name must be alphabetic")
+elif lenstr < 3:
+    print('Name to short')
+else:
+    print('Name:',name,'valid')
+
+if actnumb.isspace():
+    print('Account Number Cannot be blank')
+elif actnumb.isalpha():
+    print("Account Number Cannot be Alphabetic")
+elif lenstr < 9:
+    print ('Account Number must be 9 digits long',)
+else:
+    print ('Account Number:',actnumb)
+    
+
+if pa.isspace():
+    print('Payment Cannot be Blank')
+elif pa.isalpha():
+    print ('Payment amount must be numeric')
+elif float(pa) < 0:
+    print('Payment Cannot be Negative')
+elif float(pa) == 0:
+    print('Payment Cannot be zero')
+else:
+    print('Payment Amount:',pa,'valid')
+    
+    
+
+
+
+
+
+
+
+

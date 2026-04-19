@@ -1,0 +1,23 @@
+#Charles Eubanks
+print('Area of a rectangle')
+wdt=input('Enter Width:')
+ht=input('Enter Height:')
+width=int(wdt)
+height=int(ht)
+area=width * height
+print('Area of Rectangle:',area)
+
+print('Area of Triangle')
+bs=input('Enter base:')
+hgt=input('Enter Height:')
+hg=int(hgt)
+base=int(bs)
+ar= base * hg * 0.5
+print('Area of Triangle:',ar)
+
+print('Area of Circle')
+import math
+radius=input('Enter Radius:')
+rs=int(radius)
+areac= math.pow(rs, 2) * 3.1415
+print('Area of Circle:',areac)
